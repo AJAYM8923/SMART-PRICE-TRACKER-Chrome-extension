@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Price Tracker</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 10px;
+      font-family: sans-serif;
+    }
+    input {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 5px;
+    }
+    button {
+      width: 100%;
+      padding: 8px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    #status {
+      margin-top: 10px;
+      font-size: 0.9em;
+      color: green;
+    }
+    .error {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <h3>Track This Product</h3>
+  <div id="product-info">
+    <!-- Filled by JS -->
+  </div>
+  <input type="number" id="target-price" placeholder="Target Price" step="0.01">
+  <input type="email" id="email" placeholder="Your Email">
+  <button id="track-btn">Track Price</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
