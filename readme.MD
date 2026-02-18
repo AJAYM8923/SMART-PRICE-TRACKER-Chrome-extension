@@ -1,0 +1,1 @@
+This is a smart price tracker chrome extension to track the change in price of products on various online ecommerce applications. when there is a price drop, user will get a email notification.
